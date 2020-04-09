@@ -1,1 +1,1 @@
-Documentación
+Proyecto para la visualización de redes, haciendo uso de Three.js como motor gráfico, en el cual se puedan observar los nodos de la red y sus conexiones.
